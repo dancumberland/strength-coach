@@ -1,0 +1,5 @@
+# Your health answers and workouts are left out if you save this project with git.
+/my-training/
+
+.DS_Store
+.claude/settings.local.json
